@@ -24,23 +24,6 @@ All recipes are concatenated as one string seperated by the pipe symbol "|".
 #RECIPE_NAME / HASH on Picobrew.com / STEP_NAME, TEMPERATURE, DURATION, COMPARTMENT , DRAIN / |#
 ```
 
-
-## Initial Request
-This request is send initially when you start the system. Not really sure what it does.
-
-##### GET
-`http://www.picobrew.com/API/SyncUser?user=3ccfxxxxxxxxxxxxxxxxxxxxxxxxxa39&machine`
-
-###### PARAMETERS
-- `user` user id
-- `machine` usually the "Zymatic" id but in this case nothing
-
-##### RESPONSE
-```
-\r\n
-#!#
-```
-
 ## Get all cleaning/rinse recipes
 This retrieves the cleaning / rinse recipes from the "Clean/Rinse" menu item. The recipe follow the same schema as above.
 
@@ -61,7 +44,7 @@ NAME = An arbitrary string
 TEMPERATURE = in °F
 TIME = Duration the program step in minutes
 LOCATION = 0 : Between Compartments, 1 : Mash Compartment, 2 : Adjunct Compartment A, 3 : Adjunct B, 4 : Adjunct C, 5 : Adjunct C, 6 : Chiller(?)
-DRAIN = 0 - 10 Pump strength
+DRAIN = Duration in minutes to run the pump and drain
 ```
 
 ###### PARAMETERS
@@ -116,7 +99,7 @@ After starting a new brew session the machine constantly sends feedback to Picob
 - `data` Temperature reading like `2%2F67|1%2F75|3%2F74|4%2F76` or the name of the current step of the brew process like `Heat%20Water`
 - `state` ???
 - `step` The current state of the machine. Critical to correctly resuming a session.
-- `code` 1 : Log new program step, 2 : Temperature data for current step, 3 : Abort Session
+- `code` 1 : Log new program step, 2 : Temperature data for current step, 3 : End Session
 
 The temperature readings have the following structure:
 ```
