@@ -25,7 +25,7 @@ This is the tricky part. You have to fool the machine into believing the url `ww
 
 1. Start the PicoBrew server
 2. Use the Internet Sharing feature of OSX. Either share your Wifi or Ethernet connection
-3. Modify your `hosts`file under `etc/hosts` and add the following line to the end:
+3. Modify your `hosts` file under `etc/hosts` and add the following line to the end:
 ```
 192.168.2.1    www.picobrew.com
 ```

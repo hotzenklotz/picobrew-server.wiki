@@ -103,7 +103,7 @@ After starting a new brew session the machine constantly sends feedback to Picob
 
 The temperature readings have the following structure:
 ```
-Heat Loop °F | Wort °F | Board °F | Heat Loop °F
+Heat Loop °F | Wort °F | Board °F | Heat Loop 2 °F
 ```
 
 ##### RESPONSE
