@@ -19,7 +19,9 @@ The PicoBrew Server and UI will run under `http://localhost`(port 80).
 This is the tricky part. You have to fool the machine into believing the url `www.picobrew.com` belongs to your server. (DNS spoofing) There is several ways to do this:
 
 - Connect the machine to your computer through an ad-hoc network and modify the `hosts` files.
-- Some router allows you to configure your DNS settings accordingly.
+- Some router allows you to configure your DNS settings accordingly:
+    - Either you can specify a new DNS server (e.g. dnsmasq) that you can custom configure
+    - or you can list a single domain and the IP address it should resolve too
 
 ### OSX
 
