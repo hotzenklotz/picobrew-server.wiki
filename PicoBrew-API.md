@@ -11,8 +11,8 @@ This request retrieves all the user recipes from the server.
 
 
 ###### PARAMETERS
-- `user`: Some user id. Haven't seen it on the Picobrew.com website yet.
-- `machine` : The "Zymatic ID" number. This can be found in your Picobrew.com profile.
+- `user`: Some user id. This can be found on picobrew.com, after logging in, in your account profile under "Profile GUID"
+- `machine` : The "Zymatic ID" number. This can be found on Picobrew.com under 'Brew' next to your Machine description as "UID" (for Zymatic).
 
 ##### RESPONSE
 All recipes are concatenated as one string seperated by the pipe symbol "|".
