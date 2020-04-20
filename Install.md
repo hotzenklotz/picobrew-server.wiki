@@ -3,7 +3,7 @@
 ## 1) Server Installation
 Download the project from Github either through git or download a [zip](https://github.com/hotzenklotz/picobrew-server/archive/master.zip).
 
-Make sure you have Python (2.7) installed.
+Make sure you have Python (3.6 or greater) installed.
 
 ```
 // Install Python requirements
@@ -32,5 +32,6 @@ This is the tricky part. You have to fool the machine into believing the url `ww
 192.168.2.1    www.picobrew.com
 ```
 The IP address must match the Mac's internet sharing bridge (check `ifconfig`)
+
 4. Connect the PicoBrew machine through the above network interface.
 5. If everything works correctly, you will see incoming requests logged to the terminal.
