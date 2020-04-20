@@ -13,7 +13,7 @@ pip install -r requirements.txt
 sudo python server.py
 ```
 
-The PicoBrew Server and UI will run under `http://localhost`(port 80).
+The PicoBrew Server and UI will run under `http://localhost:5000` (Port 5000 is used by default. This can be edited in server.py)
 
 ## 2) Connect the PicoBrew machine
 This is the tricky part. You have to fool the machine into believing the url `www.picobrew.com` belongs to your server. (DNS spoofing) There is several ways to do this:
